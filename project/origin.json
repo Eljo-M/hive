@@ -1,0 +1,44 @@
+{
+  "archive": "HIVE-retention-22.zip",
+  "sha256": "c9610c2a602ce605b1cfe2040d49bf23936287544f16dc5312ef0264e1607bcf",
+  "source_files": {
+    "retained.py": "34eed8dabb6cbe3675d4d4ef63a04f315a0ef69a335259c4767aa26184215bf3",
+    "HIVE-outbox-20/LICENSE": "aff45ef231a87e2c19572d2fcdb77566c6432424df2b4ff886e2b61fcd912546",
+    "HIVE-outbox-20/durable.py": "dc3e7452aa77a0b44f5a88bf0ffcbdbbe1309ef65c8b12a1707783a296b1dff1",
+    "HIVE-outbox-20/outbox.py": "93ea5911d8b85c40049b01209bfebedb60ed6477b84ebf1d192f67e9d09e4b86",
+    "HIVE-outbox-20/codec.py": "0183cecd9e942bcead98bd8b4ea4e5ef7f9cdfcdb79db0ba1b064df879a3a6fd",
+    "HIVE-outbox-20/hlf1.py": "88ded23afd01bb0c4b398741e2e9003aecfced50ce2cd7b4acaf1195f71e64ea",
+    "HIVE-outbox-20/rpc.py": "5953b88d7ac3ceeba1fe3daff593a7d4ebf82e82c04b9f325953fe41bc3ba50a",
+    "HIVE-outbox-20/hive_kv/fast_path.py": "72200272807f8901831452e8fbf1c23e7c5fbc40d7430d86186e21425e337768"
+  },
+  "prior": {
+    "archives": {
+      "HIVE-outbox-20.zip": "8e0ef9b68a7962ccb14b39e75c4213ae95cb1d3490b1c40e2a4423571d0d83a0",
+      "Precision-recovery-21.zip": "7aea2a19b50e360f256ed6fae72962430fc2fd780049332fcc82e6a2bd39fbd2"
+    },
+    "sources": {
+      "outbox.py": "cf35bdc417fc279bed6ad4f6f8707aa3fcdb7dcbb2ddc37f477c4be72aa171d0",
+      "durable.py": "dc3e7452aa77a0b44f5a88bf0ffcbdbbe1309ef65c8b12a1707783a296b1dff1",
+      "protocol.py": "cc5dd06af3fac635258c7ac94f9622abe0de011530e48e6fbde3fb85febf02a4",
+      "hlf1.py": "88ded23afd01bb0c4b398741e2e9003aecfced50ce2cd7b4acaf1195f71e64ea",
+      "codec.py": "0183cecd9e942bcead98bd8b4ea4e5ef7f9cdfcdb79db0ba1b064df879a3a6fd",
+      "crashes.py": "9540a163b3ffbea6f1c44b4218c9806e5e96d1c8dddcb87cef055e16fdfdd1ca",
+      "rpc.py": "5953b88d7ac3ceeba1fe3daff593a7d4ebf82e82c04b9f325953fe41bc3ba50a",
+      "worker.py": "212022c5b0658455c212fe640e1a215fb687c5048194ea7cc301eaf2719739b8",
+      "samples.py": "90d5c883c459b3a9c4e581c2c7c3971f4a64360d6e34908de92ff4a6a3384f64",
+      "hive_kv/__init__.py": "d35640e66d418a07edf1f09abadc979cc7e6541413ebe752da7e9d06f373fa01",
+      "hive_kv/fast_path.py": "72200272807f8901831452e8fbf1c23e7c5fbc40d7430d86186e21425e337768",
+      "hive_kv/host_bridge.py": "c49e29fc54666b70aef76139eb76a46d0ded2919ba948b1d0112e22a63b129b3",
+      "hive_kv/guarded_transport.py": "bc001e296a827ebdf5153a6cca558b1259fa550c143ba523464e6797f9d01512",
+      "reference/hive_frame65.py": "702c03987cd82b6a98248e68d198f98ebab4539227172c08f297d89ebebac081",
+      "LICENSE": "aff45ef231a87e2c19572d2fcdb77566c6432424df2b4ff886e2b61fcd912546",
+      "hive_kv/causal_policy.py": "6a7d5d92e17f0a81664a3b686befb06ccfff45c6f507d36ad22cfdc76b85d3ec",
+      "hive_kv/hysteresis_v8_35.py": "be34292ff0dd644560f9f76c7e8f585bc07caa1dc46379386e7bd527951a4055",
+      "hive_kv/link_des.py": "e217734ea3f863dc7e465c10e426d180ba8cc3d9092fea048327cae519642d78",
+      "hive_kv/paired_holdout.py": "1902a36e3c15ae2b8ab690f58f25416e059937adb1879c21fbaea3e7a092ec9c",
+      "hive_kv/regression_v8_33.py": "fa501ec1e43269d2f67cfae447d4a5a0368feb5c62b02280670e73bad0285f74",
+      "hive_kv/reversal_audit.py": "874d857a9209b4863fc5324de08da98d38051be6320c079b0d9e0377f663a0b7",
+      "hive_kv/selection_risk.py": "5413ebc14aa1e418ca8c2aa55aa10c646dbea5c910bca5ae3aa2cd7034da59a7"
+    }
+  }
+}

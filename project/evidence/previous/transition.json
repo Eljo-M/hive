@@ -1,0 +1,27 @@
+{
+  "modes": [
+    "normal",
+    "optimized"
+  ],
+  "previous_sha256": "c9610c2a602ce605b1cfe2040d49bf23936287544f16dc5312ef0264e1607bcf",
+  "trace": [
+    [
+      "previous",
+      "UNKNOWN_EXPIRED",
+      0,
+      1
+    ],
+    [
+      "candidate",
+      "CANCELLED",
+      2,
+      2
+    ],
+    [
+      "rollback",
+      "COMMITTED",
+      3,
+      3
+    ]
+  ]
+}

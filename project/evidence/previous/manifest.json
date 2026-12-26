@@ -1,0 +1,21 @@
+{
+  "LICENSE": "aff45ef231a87e2c19572d2fcdb77566c6432424df2b4ff886e2b61fcd912546",
+  "OPERATIONS.md": "94036aa53d00d2cfa5163fe47bd939e1f25b7631068292ae7fcb931fce7fc2b3",
+  "README.md": "9c16fe4420efb3041bc48efd9b4ea38160cc3de504875ce17daef374bbcec7cd",
+  "check_release.py": "209a4b113aac53daac29974bc45bddcded8991e0dd53d393d7831a5a88acaff8",
+  "evidence/local.json": "24f7a99fde34e46641594700aded9dfc10e8a2afbbf4e13b4c46eb484a7ee6c3",
+  "evidence/transition.json": "a31636b35e87d067352491be81bfd4e61f0a7de65ff78f409a734c5c37c1f23c",
+  "origin.json": "1db3d112e836d3ea70ab59006c493d529cb517a9b1c7283f82027bdef0283d7c",
+  "pyproject.toml": "1e987b7f7bb18bd36a35706604fc0012b9c9873b1d49f83c20683822044a1db8",
+  "replay.py": "a7af4ee919127a694b5a5149794080701cede963b5541ce98a52a07e9e642f29",
+  "src/hive_mailbox/__init__.py": "03d559718185764a7b90fe1a7a5e277ef98c176a1d912256ac787838ad761d05",
+  "src/hive_mailbox/_fast_path.py": "901aff88cec97cfca4a961303ed8df54e168d76df38f1d3d53118b9df51534a3",
+  "src/hive_mailbox/_frame.py": "406b73273ef35d8e119eb016ce28a67f071acf88a4319ac8c3159a9b24344b4b",
+  "src/hive_mailbox/_mailbox.py": "a85dc1d48909bae0db3bd5d9a5e54bb9230641b4ca935922a65a3d536b267845",
+  "src/hive_mailbox/_outbox.py": "80141061ec2c8ba0de089f804585b0435b912f7e64a3670080380ac1c5a23efb",
+  "src/hive_mailbox/_paired.py": "e4d2b20041c445b2e74c9fc24d72b7705de042e776cc657008b9f2c4586cd8cc",
+  "src/hive_mailbox/_rpc.py": "99995354b71314b7e72d7c328b40bad5c5257ec29efed46dd45e1b8ef725bbcb",
+  "src/hive_mailbox/codec.py": "b9df692b498c067d002ad601577ee9970a9204e775e337d76878037468dbf05b",
+  "tests/installed.py": "88248e1748a0ef189f24071b4371ddc2ced49c7ec958c88fb3f31c4470f8702f",
+  "tests/transition.py": "b2e275ee82421bc0fbae62ae33b67e228dfbde8a86983abbfb58e6ece2334580"
+}

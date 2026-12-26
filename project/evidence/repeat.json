@@ -1,0 +1,1991 @@
+{
+  "arch": "AMD64",
+  "build": {
+    "pip": "25.0.1",
+    "setuptools": "78.1.0",
+    "wheel": "0.48.0"
+  },
+  "dependencies": [
+    "numpy==2.3.5"
+  ],
+  "loopback": [
+    {
+      "mode": "normal",
+      "pressure": {
+        "attempts": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            2
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            10,
+            2
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            13,
+            2
+          ],
+          [
+            14,
+            1
+          ],
+          [
+            14,
+            2
+          ],
+          [
+            15,
+            1
+          ],
+          [
+            15,
+            2
+          ]
+        ],
+        "decisions": [
+          "COMMITTED",
+          "COMMITTED",
+          "RETRY",
+          "COMMITTED",
+          "RETRY",
+          "COMMITTED",
+          "RETRY",
+          "COMMITTED",
+          "RETRY",
+          "COMMITTED",
+          "RETRY",
+          "COMMITTED",
+          "RETRY",
+          "COMMITTED",
+          "RETRY",
+          "COMMITTED",
+          "RETRY",
+          "COMMITTED",
+          "RETRY",
+          "COMMITTED",
+          "RETRY",
+          "COMMITTED",
+          "RETRY",
+          "COMMITTED",
+          "RETRY",
+          "COMMITTED",
+          "RETRY",
+          "COMMITTED",
+          "RETRY",
+          "COMMITTED"
+        ],
+        "delay_ms": 10,
+        "elapsed_ns": 1277820800,
+        "p50_ns": 60945800,
+        "p95_ns": 370408000,
+        "payload_bytes": 4194304,
+        "payload_mib_s": 3.1303,
+        "receiver": {
+          "applied": 16,
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "payload_sha256": "e4c04cc7d300bd4f709e48056db6fce286b21e5a578321b1c90b3fafb9886519",
+          "peak_bytes": 524288,
+          "released": 16,
+          "remaining": 0,
+          "statuses": [
+            "DUPLICATE",
+            "ACK",
+            "CAPACITY",
+            "ACK",
+            "CAPACITY",
+            "ACK",
+            "CAPACITY",
+            "ACK",
+            "CAPACITY",
+            "ACK",
+            "CAPACITY",
+            "ACK",
+            "CAPACITY",
+            "ACK",
+            "CAPACITY",
+            "ACK",
+            "CAPACITY",
+            "ACK",
+            "CAPACITY",
+            "ACK",
+            "CAPACITY",
+            "ACK",
+            "CAPACITY",
+            "ACK",
+            "CAPACITY",
+            "ACK",
+            "CAPACITY",
+            "ACK",
+            "CAPACITY",
+            "ACK"
+          ]
+        },
+        "reply_bytes": 3060,
+        "request_bytes": 8130587,
+        "restart": {
+          "exit": 73,
+          "pending_epoch": 1,
+          "receiver_applied": 1,
+          "sender_cursor": 0
+        },
+        "sender_cursor": 16,
+        "sender_remaining": 0,
+        "stage_to_commit_ns": [
+          370408000,
+          28252400,
+          53012600,
+          63944200,
+          79050600,
+          51700000,
+          50591500,
+          83481900,
+          65205700,
+          68764500,
+          59100200,
+          51313300,
+          49802700,
+          67852800,
+          60945800,
+          65311400
+        ]
+      },
+      "refused": [
+        "issue past pending head",
+        "oversize header",
+        "truncated request",
+        "bad request CRC",
+        "trailing request",
+        "missing half-close",
+        "stale reply",
+        "truncated reply",
+        "trailing reply",
+        "bad reply CRC"
+      ],
+      "steady": {
+        "attempts": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            14,
+            1
+          ],
+          [
+            15,
+            1
+          ],
+          [
+            16,
+            1
+          ],
+          [
+            17,
+            1
+          ],
+          [
+            18,
+            1
+          ],
+          [
+            19,
+            1
+          ],
+          [
+            20,
+            1
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            22,
+            1
+          ],
+          [
+            23,
+            1
+          ],
+          [
+            24,
+            1
+          ],
+          [
+            25,
+            1
+          ],
+          [
+            26,
+            1
+          ],
+          [
+            27,
+            1
+          ],
+          [
+            28,
+            1
+          ],
+          [
+            29,
+            1
+          ],
+          [
+            30,
+            1
+          ],
+          [
+            31,
+            1
+          ]
+        ],
+        "decisions": [
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED"
+        ],
+        "delay_ms": 0,
+        "elapsed_ns": 1290288800,
+        "p50_ns": 41713600,
+        "p95_ns": 54331300,
+        "payload_bytes": 8388608,
+        "payload_mib_s": 6.2002,
+        "receiver": {
+          "applied": 32,
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          "payload_sha256": "8302357ebec8d0e1a45591629de67a59f6c07a402540781d53b828db6da18bd8",
+          "peak_bytes": 262144,
+          "released": 32,
+          "remaining": 0,
+          "statuses": [
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK"
+          ]
+        },
+        "reply_bytes": 3264,
+        "request_bytes": 8392864,
+        "restart": null,
+        "sender_cursor": 32,
+        "sender_remaining": 0,
+        "stage_to_commit_ns": [
+          31409900,
+          29463000,
+          44810300,
+          38371000,
+          29884400,
+          47635300,
+          26990600,
+          48214100,
+          41713600,
+          49714500,
+          46105800,
+          36323000,
+          50095500,
+          26740400,
+          28171400,
+          45591600,
+          42096300,
+          45136000,
+          47635900,
+          52330000,
+          26729000,
+          27383900,
+          40544900,
+          47088300,
+          28750200,
+          28635400,
+          29102600,
+          41658700,
+          48034800,
+          54021700,
+          55123500,
+          54331300
+        ]
+      },
+      "version": "0.26.0rc2"
+    },
+    {
+      "mode": "optimized",
+      "pressure": {
+        "attempts": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            2
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            10,
+            2
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            13,
+            2
+          ],
+          [
+            14,
+            1
+          ],
+          [
+            14,
+            2
+          ],
+          [
+            15,
+            1
+          ],
+          [
+            15,
+            2
+          ]
+        ],
+        "decisions": [
+          "COMMITTED",
+          "COMMITTED",
+          "RETRY",
+          "COMMITTED",
+          "RETRY",
+          "COMMITTED",
+          "RETRY",
+          "COMMITTED",
+          "RETRY",
+          "COMMITTED",
+          "RETRY",
+          "COMMITTED",
+          "RETRY",
+          "COMMITTED",
+          "RETRY",
+          "COMMITTED",
+          "RETRY",
+          "COMMITTED",
+          "RETRY",
+          "COMMITTED",
+          "RETRY",
+          "COMMITTED",
+          "RETRY",
+          "COMMITTED",
+          "RETRY",
+          "COMMITTED",
+          "RETRY",
+          "COMMITTED",
+          "RETRY",
+          "COMMITTED"
+        ],
+        "delay_ms": 10,
+        "elapsed_ns": 1779265400,
+        "p50_ns": 66786000,
+        "p95_ns": 682065800,
+        "payload_bytes": 4194304,
+        "payload_mib_s": 2.2481,
+        "receiver": {
+          "applied": 16,
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "payload_sha256": "e4c04cc7d300bd4f709e48056db6fce286b21e5a578321b1c90b3fafb9886519",
+          "peak_bytes": 524288,
+          "released": 16,
+          "remaining": 0,
+          "statuses": [
+            "DUPLICATE",
+            "ACK",
+            "CAPACITY",
+            "ACK",
+            "CAPACITY",
+            "ACK",
+            "CAPACITY",
+            "ACK",
+            "CAPACITY",
+            "ACK",
+            "CAPACITY",
+            "ACK",
+            "CAPACITY",
+            "ACK",
+            "CAPACITY",
+            "ACK",
+            "CAPACITY",
+            "ACK",
+            "CAPACITY",
+            "ACK",
+            "CAPACITY",
+            "ACK",
+            "CAPACITY",
+            "ACK",
+            "CAPACITY",
+            "ACK",
+            "CAPACITY",
+            "ACK",
+            "CAPACITY",
+            "ACK"
+          ]
+        },
+        "reply_bytes": 3060,
+        "request_bytes": 8130587,
+        "restart": {
+          "exit": 73,
+          "pending_epoch": 1,
+          "receiver_applied": 1,
+          "sender_cursor": 0
+        },
+        "sender_cursor": 16,
+        "sender_remaining": 0,
+        "stage_to_commit_ns": [
+          682065800,
+          66319900,
+          76341300,
+          83235100,
+          60231200,
+          60569600,
+          94721000,
+          60949000,
+          76229300,
+          62338800,
+          89885200,
+          66786000,
+          94993300,
+          61152000,
+          62950100,
+          70568600
+        ]
+      },
+      "refused": [
+        "issue past pending head",
+        "oversize header",
+        "truncated request",
+        "bad request CRC",
+        "trailing request",
+        "missing half-close",
+        "stale reply",
+        "truncated reply",
+        "trailing reply",
+        "bad reply CRC"
+      ],
+      "steady": {
+        "attempts": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            14,
+            1
+          ],
+          [
+            15,
+            1
+          ],
+          [
+            16,
+            1
+          ],
+          [
+            17,
+            1
+          ],
+          [
+            18,
+            1
+          ],
+          [
+            19,
+            1
+          ],
+          [
+            20,
+            1
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            22,
+            1
+          ],
+          [
+            23,
+            1
+          ],
+          [
+            24,
+            1
+          ],
+          [
+            25,
+            1
+          ],
+          [
+            26,
+            1
+          ],
+          [
+            27,
+            1
+          ],
+          [
+            28,
+            1
+          ],
+          [
+            29,
+            1
+          ],
+          [
+            30,
+            1
+          ],
+          [
+            31,
+            1
+          ]
+        ],
+        "decisions": [
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED",
+          "COMMITTED"
+        ],
+        "delay_ms": 0,
+        "elapsed_ns": 1303096700,
+        "p50_ns": 42485400,
+        "p95_ns": 56484500,
+        "payload_bytes": 8388608,
+        "payload_mib_s": 6.1392,
+        "receiver": {
+          "applied": 32,
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          "payload_sha256": "8302357ebec8d0e1a45591629de67a59f6c07a402540781d53b828db6da18bd8",
+          "peak_bytes": 262144,
+          "released": 32,
+          "remaining": 0,
+          "statuses": [
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK",
+            "ACK"
+          ]
+        },
+        "reply_bytes": 3264,
+        "request_bytes": 8392864,
+        "restart": null,
+        "sender_cursor": 32,
+        "sender_remaining": 0,
+        "stage_to_commit_ns": [
+          56484500,
+          57249800,
+          43479500,
+          47036300,
+          33660600,
+          43994400,
+          45705100,
+          48394900,
+          29753500,
+          31328900,
+          44033600,
+          48475100,
+          49447800,
+          29013900,
+          42485400,
+          28155400,
+          46005200,
+          41675300,
+          39611100,
+          28711000,
+          51604400,
+          45668400,
+          34356100,
+          46388400,
+          53877100,
+          31282000,
+          32761500,
+          30843200,
+          30114900,
+          30806200,
+          33613500,
+          46903400
+        ]
+      },
+      "version": "0.26.0rc2"
+    }
+  ],
+  "name": "hive-mailbox",
+  "pipeline": [
+    {
+      "boundaries": {
+        "after_release": [
+          "after_release",
+          74,
+          1,
+          33424355,
+          1,
+          0
+        ],
+        "drain": "DRAIN_TIMEOUT",
+        "exhausted": "EXHAUSTED_UNKNOWN",
+        "expired": "UNKNOWN_EXPIRED",
+        "explicit": "LOCAL_DATA",
+        "mixed": {
+          "amounts": [
+            33424355
+          ],
+          "applied": 1,
+          "cancelled": 1,
+          "closed": true,
+          "count": 1,
+          "next_id": 2,
+          "order": [
+            0
+          ],
+          "queued_bytes": 0,
+          "released": 1,
+          "total": 33424355
+        },
+        "paused": [
+          "PAUSED",
+          "PAUSED"
+        ]
+      },
+      "delivery": {
+        "attempts": 3,
+        "consumed": [
+          "REPLAYED",
+          "APPLIED"
+        ],
+        "crashes": [
+          [
+            "before_effect_commit",
+            71,
+            0,
+            0,
+            0,
+            262144
+          ],
+          [
+            "after_effect_commit",
+            72,
+            1,
+            33424355,
+            0,
+            262144
+          ]
+        ],
+        "final": {
+          "amounts": [
+            33424355,
+            33445567
+          ],
+          "applied": 2,
+          "cancelled": 0,
+          "closed": true,
+          "count": 2,
+          "next_id": 2,
+          "order": [
+            0,
+            1
+          ],
+          "queued_bytes": 0,
+          "released": 2,
+          "total": 66869922
+        },
+        "premature": "AWAITING_SENDER",
+        "slow_ms": 75,
+        "steps": [
+          [
+            "COMMITTED",
+            1,
+            1,
+            "ACK"
+          ],
+          [
+            "CAPACITY_TIMEOUT",
+            1,
+            1,
+            "CAPACITY"
+          ],
+          [
+            "CAPACITY_TIMEOUT",
+            1,
+            1,
+            "CAPACITY"
+          ],
+          [
+            "UNKNOWN",
+            1,
+            2,
+            null
+          ],
+          [
+            "UNKNOWN",
+            1,
+            2,
+            null
+          ],
+          [
+            "COMMITTED",
+            2,
+            3,
+            "DUPLICATE"
+          ]
+        ],
+        "stops": [
+          "CLOSED",
+          "CLOSED"
+        ]
+      },
+      "installed": true,
+      "last_epoch": {
+        "cancelled_while_full": "CANCELLED",
+        "duplicate": [
+          2,
+          "DUPLICATE"
+        ],
+        "final": {
+          "amounts": [
+            33424355,
+            33445567
+          ],
+          "applied": 2,
+          "cancelled": 1,
+          "closed": true,
+          "count": 2,
+          "next_id": 3,
+          "order": [
+            0,
+            1
+          ],
+          "queued_bytes": 0,
+          "released": 2,
+          "total": 66869922
+        },
+        "first": "COMMITTED",
+        "full": "CAPACITY_TIMEOUT",
+        "resumed": "COMMITTED",
+        "retry": [
+          2,
+          "ACK"
+        ],
+        "retry_final": {
+          "amounts": [
+            33424355,
+            33445567
+          ],
+          "applied": 2,
+          "cancelled": 0,
+          "closed": true,
+          "count": 2,
+          "next_id": 2,
+          "order": [
+            0,
+            1
+          ],
+          "queued_bytes": 0,
+          "released": 2,
+          "total": 66869922
+        },
+        "retry_wait": "CAPACITY_TIMEOUT",
+        "unspent_epoch": 0
+      },
+      "mode": "normal",
+      "refused": [
+        "wrong sender path",
+        "missing effect store",
+        "missing receipt",
+        "wrong identity",
+        "changed tally",
+        "changed effect and tally",
+        "altered stop",
+        "wrong binding"
+      ],
+      "retirement_damage": [
+        {
+          "payload_sha256": "f3362c1abef525fe5f8470f1feddf70b8203d4cf3d5b87c21431e21448634bc7",
+          "queued_bytes": 262144,
+          "released": 0,
+          "reopen": "REFUSED",
+          "replay": false
+        },
+        {
+          "payload_sha256": "f3362c1abef525fe5f8470f1feddf70b8203d4cf3d5b87c21431e21448634bc7",
+          "queued_bytes": 262144,
+          "released": 0,
+          "reopen": "REFUSED",
+          "replay": true
+        }
+      ],
+      "sustained": {
+        "capacity_retries": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          9,
+          10,
+          11
+        ],
+        "delay_ms": 75,
+        "elapsed_ns": 1421025100,
+        "final": {
+          "amounts": [
+            33424355,
+            33445567,
+            33312024,
+            33425493,
+            33381451,
+            33367347,
+            33528746,
+            33436890,
+            33373425,
+            33374825
+          ],
+          "applied": 10,
+          "cancelled": 2,
+          "closed": true,
+          "count": 10,
+          "next_id": 12,
+          "order": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11
+          ],
+          "queued_bytes": 0,
+          "released": 10,
+          "total": 334070123
+        },
+        "floor": 8,
+        "payload_bytes": 2621440,
+        "payload_mib_s": 1.7593,
+        "reservations": [
+          [
+            0,
+            1,
+            "ACK"
+          ],
+          [
+            1,
+            2,
+            "ACK"
+          ],
+          [
+            2,
+            2,
+            "ACK"
+          ],
+          [
+            3,
+            1,
+            "CANCELLED"
+          ],
+          [
+            4,
+            2,
+            "ACK"
+          ],
+          [
+            5,
+            2,
+            "ACK"
+          ],
+          [
+            6,
+            2,
+            "ACK"
+          ],
+          [
+            7,
+            2,
+            "ACK"
+          ],
+          [
+            8,
+            1,
+            "CANCELLED"
+          ],
+          [
+            9,
+            2,
+            "ACK"
+          ],
+          [
+            10,
+            2,
+            "ACK"
+          ],
+          [
+            11,
+            2,
+            "ACK"
+          ]
+        ]
+      },
+      "version": "0.26.0rc2"
+    },
+    {
+      "boundaries": {
+        "after_release": [
+          "after_release",
+          74,
+          1,
+          33424355,
+          1,
+          0
+        ],
+        "drain": "DRAIN_TIMEOUT",
+        "exhausted": "EXHAUSTED_UNKNOWN",
+        "expired": "UNKNOWN_EXPIRED",
+        "explicit": "LOCAL_DATA",
+        "mixed": {
+          "amounts": [
+            33424355
+          ],
+          "applied": 1,
+          "cancelled": 1,
+          "closed": true,
+          "count": 1,
+          "next_id": 2,
+          "order": [
+            0
+          ],
+          "queued_bytes": 0,
+          "released": 1,
+          "total": 33424355
+        },
+        "paused": [
+          "PAUSED",
+          "PAUSED"
+        ]
+      },
+      "delivery": {
+        "attempts": 3,
+        "consumed": [
+          "REPLAYED",
+          "APPLIED"
+        ],
+        "crashes": [
+          [
+            "before_effect_commit",
+            71,
+            0,
+            0,
+            0,
+            262144
+          ],
+          [
+            "after_effect_commit",
+            72,
+            1,
+            33424355,
+            0,
+            262144
+          ]
+        ],
+        "final": {
+          "amounts": [
+            33424355,
+            33445567
+          ],
+          "applied": 2,
+          "cancelled": 0,
+          "closed": true,
+          "count": 2,
+          "next_id": 2,
+          "order": [
+            0,
+            1
+          ],
+          "queued_bytes": 0,
+          "released": 2,
+          "total": 66869922
+        },
+        "premature": "AWAITING_SENDER",
+        "slow_ms": 75,
+        "steps": [
+          [
+            "COMMITTED",
+            1,
+            1,
+            "ACK"
+          ],
+          [
+            "CAPACITY_TIMEOUT",
+            1,
+            1,
+            "CAPACITY"
+          ],
+          [
+            "CAPACITY_TIMEOUT",
+            1,
+            1,
+            "CAPACITY"
+          ],
+          [
+            "UNKNOWN",
+            1,
+            2,
+            null
+          ],
+          [
+            "UNKNOWN",
+            1,
+            2,
+            null
+          ],
+          [
+            "COMMITTED",
+            2,
+            3,
+            "DUPLICATE"
+          ]
+        ],
+        "stops": [
+          "CLOSED",
+          "CLOSED"
+        ]
+      },
+      "installed": true,
+      "last_epoch": {
+        "cancelled_while_full": "CANCELLED",
+        "duplicate": [
+          2,
+          "DUPLICATE"
+        ],
+        "final": {
+          "amounts": [
+            33424355,
+            33445567
+          ],
+          "applied": 2,
+          "cancelled": 1,
+          "closed": true,
+          "count": 2,
+          "next_id": 3,
+          "order": [
+            0,
+            1
+          ],
+          "queued_bytes": 0,
+          "released": 2,
+          "total": 66869922
+        },
+        "first": "COMMITTED",
+        "full": "CAPACITY_TIMEOUT",
+        "resumed": "COMMITTED",
+        "retry": [
+          2,
+          "ACK"
+        ],
+        "retry_final": {
+          "amounts": [
+            33424355,
+            33445567
+          ],
+          "applied": 2,
+          "cancelled": 0,
+          "closed": true,
+          "count": 2,
+          "next_id": 2,
+          "order": [
+            0,
+            1
+          ],
+          "queued_bytes": 0,
+          "released": 2,
+          "total": 66869922
+        },
+        "retry_wait": "CAPACITY_TIMEOUT",
+        "unspent_epoch": 0
+      },
+      "mode": "optimized",
+      "refused": [
+        "wrong sender path",
+        "missing effect store",
+        "missing receipt",
+        "wrong identity",
+        "changed tally",
+        "changed effect and tally",
+        "altered stop",
+        "wrong binding"
+      ],
+      "retirement_damage": [
+        {
+          "payload_sha256": "f3362c1abef525fe5f8470f1feddf70b8203d4cf3d5b87c21431e21448634bc7",
+          "queued_bytes": 262144,
+          "released": 0,
+          "reopen": "REFUSED",
+          "replay": false
+        },
+        {
+          "payload_sha256": "f3362c1abef525fe5f8470f1feddf70b8203d4cf3d5b87c21431e21448634bc7",
+          "queued_bytes": 262144,
+          "released": 0,
+          "reopen": "REFUSED",
+          "replay": true
+        }
+      ],
+      "sustained": {
+        "capacity_retries": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          9,
+          10,
+          11
+        ],
+        "delay_ms": 75,
+        "elapsed_ns": 1593257700,
+        "final": {
+          "amounts": [
+            33424355,
+            33445567,
+            33312024,
+            33425493,
+            33381451,
+            33367347,
+            33528746,
+            33436890,
+            33373425,
+            33374825
+          ],
+          "applied": 10,
+          "cancelled": 2,
+          "closed": true,
+          "count": 10,
+          "next_id": 12,
+          "order": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11
+          ],
+          "queued_bytes": 0,
+          "released": 10,
+          "total": 334070123
+        },
+        "floor": 8,
+        "payload_bytes": 2621440,
+        "payload_mib_s": 1.5691,
+        "reservations": [
+          [
+            0,
+            1,
+            "ACK"
+          ],
+          [
+            1,
+            2,
+            "ACK"
+          ],
+          [
+            2,
+            2,
+            "ACK"
+          ],
+          [
+            3,
+            1,
+            "CANCELLED"
+          ],
+          [
+            4,
+            2,
+            "ACK"
+          ],
+          [
+            5,
+            2,
+            "ACK"
+          ],
+          [
+            6,
+            2,
+            "ACK"
+          ],
+          [
+            7,
+            2,
+            "ACK"
+          ],
+          [
+            8,
+            1,
+            "CANCELLED"
+          ],
+          [
+            9,
+            2,
+            "ACK"
+          ],
+          [
+            10,
+            2,
+            "ACK"
+          ],
+          [
+            11,
+            2,
+            "ACK"
+          ]
+        ]
+      },
+      "version": "0.26.0rc2"
+    }
+  ],
+  "python": "3.12.14",
+  "runs": [
+    {
+      "admission": [
+        [
+          "stage_after_commit",
+          0,
+          0
+        ],
+        [
+          "reserve_after_commit",
+          1,
+          0
+        ],
+        [
+          "after_bit",
+          2,
+          0
+        ],
+        [
+          "record_after_reply",
+          3,
+          1
+        ]
+      ],
+      "cancel": {
+        "attempts": 2,
+        "confirmed": [
+          0
+        ],
+        "cursor": 1,
+        "reply": "EXPIRED",
+        "result": "LOCAL_CANCEL"
+      },
+      "contenders": [
+        "ALREADY_RECONCILED",
+        "LOCAL_DATA"
+      ],
+      "counts": {
+        "contenders": 2,
+        "exact_payloads": 5,
+        "max_completed": 64,
+        "process_exits": 11,
+        "refusals": 19
+      },
+      "data": {
+        "attempts": 2,
+        "confirmed": [
+          63
+        ],
+        "cursor": 64,
+        "reply": "EXPIRED",
+        "result": "LOCAL_DATA"
+      },
+      "frame_sha256": "f01b0a3fada59697bdee08fc181e5e28c0a1171b6d8b7e7bab146e8953072ca1",
+      "installed": true,
+      "mode": "normal",
+      "refused": [
+        "noncontiguous stage",
+        "corrupt bytes",
+        "K/V swap",
+        "immutable DATA",
+        "full queue",
+        "stale ACK",
+        "out-of-order release",
+        "unrecorded receipt",
+        "missing supplied packet",
+        "wrong sibling path",
+        "retry blocked on expiry",
+        "retired prefix",
+        "unrecorded receipt",
+        "missing supplied packet",
+        "wrong sibling path",
+        "retry blocked on expiry",
+        "pruned confirmation",
+        "opposite operation",
+        "damaged durable reply"
+      ],
+      "sqlite": "3.53.1",
+      "version": "0.26.0rc2"
+    },
+    {
+      "admission": [
+        [
+          "stage_after_commit",
+          0,
+          0
+        ],
+        [
+          "reserve_after_commit",
+          1,
+          0
+        ],
+        [
+          "after_bit",
+          2,
+          0
+        ],
+        [
+          "record_after_reply",
+          3,
+          1
+        ]
+      ],
+      "cancel": {
+        "attempts": 2,
+        "confirmed": [
+          0
+        ],
+        "cursor": 1,
+        "reply": "EXPIRED",
+        "result": "LOCAL_CANCEL"
+      },
+      "contenders": [
+        "ALREADY_RECONCILED",
+        "LOCAL_DATA"
+      ],
+      "counts": {
+        "contenders": 2,
+        "exact_payloads": 5,
+        "max_completed": 64,
+        "process_exits": 11,
+        "refusals": 19
+      },
+      "data": {
+        "attempts": 2,
+        "confirmed": [
+          63
+        ],
+        "cursor": 64,
+        "reply": "EXPIRED",
+        "result": "LOCAL_DATA"
+      },
+      "frame_sha256": "f01b0a3fada59697bdee08fc181e5e28c0a1171b6d8b7e7bab146e8953072ca1",
+      "installed": true,
+      "mode": "optimized",
+      "refused": [
+        "noncontiguous stage",
+        "corrupt bytes",
+        "K/V swap",
+        "immutable DATA",
+        "full queue",
+        "stale ACK",
+        "out-of-order release",
+        "unrecorded receipt",
+        "missing supplied packet",
+        "wrong sibling path",
+        "retry blocked on expiry",
+        "retired prefix",
+        "unrecorded receipt",
+        "missing supplied packet",
+        "wrong sibling path",
+        "retry blocked on expiry",
+        "pruned confirmation",
+        "opposite operation",
+        "damaged durable reply"
+      ],
+      "sqlite": "3.53.1",
+      "version": "0.26.0rc2"
+    }
+  ],
+  "source_final_ack": [
+    {
+      "attempts": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "mode": "normal",
+      "outcomes": [
+        "ACK",
+        "CAPACITY",
+        "DROPPED",
+        "DUPLICATE"
+      ],
+      "receiver_cursor": 2,
+      "released": [
+        0,
+        1
+      ],
+      "sender_cursor": 2
+    },
+    {
+      "attempts": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "mode": "optimized",
+      "outcomes": [
+        "ACK",
+        "CAPACITY",
+        "DROPPED",
+        "DUPLICATE"
+      ],
+      "receiver_cursor": 2,
+      "released": [
+        0,
+        1
+      ],
+      "sender_cursor": 2
+    }
+  ],
+  "system": "Windows",
+  "version": "0.26.0rc2",
+  "wheel": "hive_mailbox-0.26.0rc2-py3-none-any.whl",
+  "wheel_sha256": "97f7daf0f9961748676bd19643740f279cfaf982b78564eed23bc86e8fcfd27f"
+}

@@ -1,0 +1,177 @@
+{
+  "arch": "AMD64",
+  "build": {
+    "pip": "25.0.1",
+    "setuptools": "78.1.0",
+    "wheel": "0.48.0"
+  },
+  "dependencies": [
+    "numpy==2.3.5"
+  ],
+  "name": "hive-mailbox",
+  "python": "3.12.14",
+  "runs": [
+    {
+      "admission": [
+        [
+          "stage_after_commit",
+          0,
+          0
+        ],
+        [
+          "reserve_after_commit",
+          1,
+          0
+        ],
+        [
+          "after_bit",
+          2,
+          0
+        ],
+        [
+          "record_after_reply",
+          3,
+          1
+        ]
+      ],
+      "cancel": {
+        "attempts": 2,
+        "confirmed": [
+          0
+        ],
+        "cursor": 1,
+        "reply": "EXPIRED",
+        "result": "LOCAL_CANCEL"
+      },
+      "contenders": [
+        "ALREADY_RECONCILED",
+        "LOCAL_DATA"
+      ],
+      "counts": {
+        "contenders": 2,
+        "exact_payloads": 5,
+        "max_completed": 64,
+        "process_exits": 11,
+        "refusals": 19
+      },
+      "data": {
+        "attempts": 2,
+        "confirmed": [
+          63
+        ],
+        "cursor": 64,
+        "reply": "EXPIRED",
+        "result": "LOCAL_DATA"
+      },
+      "frame_sha256": "f01b0a3fada59697bdee08fc181e5e28c0a1171b6d8b7e7bab146e8953072ca1",
+      "installed": true,
+      "mode": "normal",
+      "refused": [
+        "noncontiguous stage",
+        "corrupt bytes",
+        "K/V swap",
+        "immutable DATA",
+        "full queue",
+        "stale ACK",
+        "out-of-order release",
+        "unrecorded receipt",
+        "missing supplied packet",
+        "wrong sibling path",
+        "retry blocked on expiry",
+        "retired prefix",
+        "unrecorded receipt",
+        "missing supplied packet",
+        "wrong sibling path",
+        "retry blocked on expiry",
+        "pruned confirmation",
+        "opposite operation",
+        "damaged durable reply"
+      ],
+      "sqlite": "3.53.1",
+      "version": "0.24.0rc1"
+    },
+    {
+      "admission": [
+        [
+          "stage_after_commit",
+          0,
+          0
+        ],
+        [
+          "reserve_after_commit",
+          1,
+          0
+        ],
+        [
+          "after_bit",
+          2,
+          0
+        ],
+        [
+          "record_after_reply",
+          3,
+          1
+        ]
+      ],
+      "cancel": {
+        "attempts": 2,
+        "confirmed": [
+          0
+        ],
+        "cursor": 1,
+        "reply": "EXPIRED",
+        "result": "LOCAL_CANCEL"
+      },
+      "contenders": [
+        "ALREADY_RECONCILED",
+        "LOCAL_DATA"
+      ],
+      "counts": {
+        "contenders": 2,
+        "exact_payloads": 5,
+        "max_completed": 64,
+        "process_exits": 11,
+        "refusals": 19
+      },
+      "data": {
+        "attempts": 2,
+        "confirmed": [
+          63
+        ],
+        "cursor": 64,
+        "reply": "EXPIRED",
+        "result": "LOCAL_DATA"
+      },
+      "frame_sha256": "f01b0a3fada59697bdee08fc181e5e28c0a1171b6d8b7e7bab146e8953072ca1",
+      "installed": true,
+      "mode": "optimized",
+      "refused": [
+        "noncontiguous stage",
+        "corrupt bytes",
+        "K/V swap",
+        "immutable DATA",
+        "full queue",
+        "stale ACK",
+        "out-of-order release",
+        "unrecorded receipt",
+        "missing supplied packet",
+        "wrong sibling path",
+        "retry blocked on expiry",
+        "retired prefix",
+        "unrecorded receipt",
+        "missing supplied packet",
+        "wrong sibling path",
+        "retry blocked on expiry",
+        "pruned confirmation",
+        "opposite operation",
+        "damaged durable reply"
+      ],
+      "sqlite": "3.53.1",
+      "version": "0.24.0rc1"
+    }
+  ],
+  "system": "Windows",
+  "version": "0.24.0rc1",
+  "wheel": "hive_mailbox-0.24.0rc1-py3-none-any.whl",
+  "wheel_sha256": "9cb0f045368ea97ac8f9051abf86efd22b233408266fa99c169fcbe9f727bb8c"
+}

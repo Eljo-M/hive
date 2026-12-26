@@ -1,0 +1,68 @@
+[
+  {
+    "attempts": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "mode": "normal",
+    "outcomes": [
+      "ACK",
+      "CAPACITY",
+      "DROPPED",
+      "DUPLICATE"
+    ],
+    "receiver_cursor": 2,
+    "released": [
+      0,
+      1
+    ],
+    "sender_cursor": 2
+  },
+  {
+    "attempts": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "mode": "optimized",
+    "outcomes": [
+      "ACK",
+      "CAPACITY",
+      "DROPPED",
+      "DUPLICATE"
+    ],
+    "receiver_cursor": 2,
+    "released": [
+      0,
+      1
+    ],
+    "sender_cursor": 2
+  }
+]
